@@ -1,0 +1,81 @@
+# Ignore everything
+*
+
+# But not these files
+!README.md
+!requirements.txt
+!transcribe_video.py
+!.gitignore
+
+# And not directories (to allow the structure)
+!*/
+
+# But ignore all files in subdirectories
+*/*
+!*/README.md
+
+# Specific ignores for common files
+*.env
+*.pyc
+__pycache__/
+*.log
+*.txt
+!requirements.txt
+*.json
+*.csv
+*.srt
+*.vtt
+*.mov
+*.mp4
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.mkv
+*.avi
+*.webm
+
+# Input directories
+files/
+
+# Output directories
+transcripts/
+test_output/
+output/
+
+# Python
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup

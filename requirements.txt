@@ -1,0 +1,17 @@
+# Core transcription dependencies
+faster-whisper>=0.10.0
+ffmpeg-python>=0.2.0
+
+# Audio processing
+soundfile>=0.12.1
+numpy>=1.21.0
+
+# Rich UI and progress bars
+rich>=13.0.0
+tqdm>=4.64.0
+
+# Optional speaker diarization
+pyannote.audio>=3.1.0
+
+# Additional utilities
+python-dotenv>=1.0.0
